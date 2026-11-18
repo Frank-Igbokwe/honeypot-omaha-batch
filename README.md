@@ -14,6 +14,8 @@ Watch the 7-minute walkthrough below to see how the GUI version simplifies log c
 
 *(Or click the thumbnail above to open the video on YouTube)*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
+
 ## 📂 Repository Structure
 
 ```
